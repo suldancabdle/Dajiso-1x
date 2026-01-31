@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Your File</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            padding: 40px;
+            text-align: center;
+            margin: 20px;
+        }
+
+        .header h1 {
+            color: #2d3436;
+            margin-bottom: 15px;
+            font-size: 2.5rem;
+        }
+
+        .header p {
+            color: #636e72;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .icon-large {
+            font-size: 4rem;
+            color: #4a6ee0;
+            margin: 30px 0;
+        }
+
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .feature-box {
+            flex: 1;
+            min-width: 200px;
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 5px solid #4a6ee0;
+            text-align: left;
+        }
+
+        .feature-box h3 {
+            color: #2d3436;
+            margin-bottom: 10px;
+        }
+
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 40px;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 18px 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .download-btn {
+            background: linear-gradient(to right, #4a6ee0, #6a8cff);
+            color: white;
+            box-shadow: 0 5px 15px rgba(74, 110, 224, 0.3);
+        }
+
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(74, 110, 224, 0.4);
+            background: linear-gradient(to right, #3a5ed0, #5a7cff);
+        }
+
+        .whatsapp-btn {
+            background-color: #25D366;
+            color: white;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .whatsapp-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+            background-color: #1da851;
+        }
+
+        .footer-note {
+            margin-top: 40px;
+            color: #636e72;
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+            max-width: 600px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .features {
+                flex-direction: column;
+            }
+
+            .button-container {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Your Download is Ready</h1>
+            <p>Access your file instantly with a single click. For any questions or assistance, our support team is just a message away via WhatsApp.</p>
+        </div>
+
+        <div class="icon-large">
+            <i class="fas fa-file-download"></i>
+        </div>
+
+        <div class="features">
+            <div class="feature-box">
+                <h3><i class="fas fa-shield-alt"></i> Secure & Safe</h3>
+                <p>Your download is sourced from a verified and secure provider.</p>
+            </div>
+            <div class="feature-box">
+                <h3><i class="fas fa-bolt"></i> Instant Access</h3>
+                <p>Get immediate access to your file after clicking the download button.</p>
+            </div>
+            <div class="feature-box">
+                <h3><i class="fas fa-headset"></i> Live Support</h3>
+                <p>Need help? Contact our support team directly via WhatsApp.</p>
+            </div>
+        </div>
+
+        <div class="button-container">
+            <!-- Download Button -->
+            <a href="https://refpa58144.com/L?tag=d_1878407m_4129c_&site=1878407&ad=4129" class="btn download-btn" target="_blank" id="downloadBtn">
+                <i class="fas fa-download"></i> Download Now
+            </a>
+
+            <!-- WhatsApp Button -->
+            <a href="https://wa.me/254612146161?text=Hi%2C%20I%20want%20to%20download%20the%20file%20from%20the%20page." class="btn whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> Contact via WhatsApp
+            </a>
+        </div>
+
+        <div class="footer-note">
+            <p><i class="fas fa-info-circle"></i> If the download link does not work, please contact us via the WhatsApp button above for immediate assistance.</p>
+        </div>
+    </div>
+
+    <script>
+        // Optional: Add a click event listener for the download button
+        document.getElementById('downloadBtn').addEventListener('click', function() {
+            // You could add tracking or analytics here
+            console.log('Download button clicked - ' + new Date().toLocaleString());
+        });
+    </script>
+</body>
+</html>
